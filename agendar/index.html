@@ -26,13 +26,33 @@
   </header>
 
   <main class="booking">
+    <div class="booking__bg" aria-hidden="true">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--4"></div>
+      <div class="hero__grid"></div>
+      <div class="grain"></div>
+    </div>
     <div class="container">
       <div class="booking__head">
-        <span class="pill"><span class="pill__dot"></span>Videollamada · 30 min</span>
+        <span class="pill"><span class="pill__dot"></span>Gratis y sin compromiso</span>
         <h1 class="booking__title">Elige cuándo <em>hablamos.</em></h1>
-        <p class="booking__lead">Selecciona un hueco libre y deja tus datos para reservar la llamada.</p>
+        <p class="booking__lead">Cuéntanos cómo es tu negocio y vemos juntos qué le vendría bien.</p>
       </div>
       <div class="cal-card">
+        <div class="cal-card__head">
+          <div class="cal-card__who">
+            <span class="cal-card__avatar"><img src="/favicon.svg" alt="" width="42" height="42" /></span>
+            <div>
+              <b>Llamada con Nami Agency</b>
+              <span>Elige un hueco libre y deja tus datos</span>
+            </div>
+          </div>
+          <ul class="facts">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5V12l3 2M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>30 minutos</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2ZM15 11l6-3.5v9L15 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Google Meet</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Gratis</li>
+          </ul>
+        </div>
         <div class="cal-card__embed booking__embed" id="booking">
           <div class="cal-fallback">
             <b>Calendario no disponible</b>
@@ -41,6 +61,15 @@
         </div>
       </div>
       <p class="booking__alt" id="booking-alt" hidden>¿No ves el calendario? <a id="booking-link" target="_blank" rel="noopener">Ábrelo en Google Calendar</a></p>
+
+      <section class="next" aria-labelledby="next-title">
+        <h2 class="next__title" id="next-title">Así de <em>fácil</em></h2>
+        <ol class="next__list">
+          <li><span>1</span><div><b>Reservas tu hora</b><p>Elige el día y la hora y completa el formulario.</p></div></li>
+          <li><span>2</span><div><b>Recibes el enlace</b><p>La videollamada es por Google Meet, desde el móvil o el ordenador.</p></div></li>
+          <li><span>3</span><div><b>Hablamos de tu negocio</b><p>Te damos ideas concretas y, si encajamos, una propuesta a medida.</p></div></li>
+        </ol>
+      </section>
     </div>
   </main>
 

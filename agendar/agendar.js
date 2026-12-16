@@ -16,5 +16,8 @@ if (BOOKING_URL.startsWith("https://calendar.google.com/calendar/")) {
   const frame = document.createElement("iframe");
   frame.src = url.href;
   frame.title = "Calendario para reservar una reunión con Nami Agency";
-  document.getElementById("booking").replaceChildren(frame);
+  const box = document.getElementById("booking");
+  box.classList.add("is-loading");
+  frame.addEventListener("load", () => box.classList.remove("is-loading"));
+  box.replaceChildren(frame);
 }
