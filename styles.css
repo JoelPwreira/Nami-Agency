@@ -431,11 +431,30 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   padding: 40px; text-align: center;
   background: radial-gradient(80% 60% at 50% 30%, var(--sky-100), var(--white) 70%);
 }
-.cal-fallback__icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; background: var(--white); color: var(--coral); box-shadow: 0 20px 40px -20px rgba(10,22,51,.4), inset 0 0 0 1px var(--line); }
-.cal-fallback__icon svg { width: 30px; height: 30px; }
 .cal-fallback b { margin-top: 8px; font-size: 22px; letter-spacing: -.02em; color: var(--navy-900); }
 .cal-fallback p { max-width: 340px; color: var(--muted); font-size: 15px; }
-.cal-fallback .btn { margin-top: 10px; }
+
+.facts { display: flex; flex-wrap: wrap; gap: 8px; }
+.facts li { display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px 7px 10px; border-radius: 99px; font-size: 13.5px; font-weight: 600; color: var(--navy-800); background: var(--sky-100); }
+.facts svg { width: 17px; height: 17px; color: var(--coral); }
+
+/* --- Invitación a reservar (landing) --- */
+.invite { display: flex; flex-direction: column; align-items: center; padding: 36px 32px 40px; text-align: center; }
+.invite__art { position: relative; width: min(100%, 330px); margin-bottom: 40px; }
+.invite__cal { padding: 18px 20px 22px; border-radius: 20px; background: linear-gradient(160deg, var(--sky-100), var(--sky-50)); box-shadow: inset 0 0 0 1px rgba(111,177,255,.25); }
+.invite__bar { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
+.invite__bar b { width: 84px; height: 10px; margin-right: auto; border-radius: 5px; background: var(--navy-900); }
+.invite__bar span { width: 20px; height: 20px; border-radius: 50%; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); }
+.invite__dots { display: grid; grid-template-columns: repeat(7, 1fr); gap: 9px; }
+.invite__dots i { aspect-ratio: 1; border-radius: 9px; background: rgba(255,255,255,.85); }
+.invite__dots .is-on { background: var(--sky-300); }
+.invite__dots .is-pick { background: var(--coral); box-shadow: 0 10px 20px -6px rgba(255,107,91,.8); }
+.invite__toast { position: absolute; right: -14px; bottom: -18px; display: flex; align-items: center; gap: 8px; padding: 10px 16px 10px 11px; border-radius: 14px; font-size: 13.5px; font-weight: 600; color: var(--white); background: var(--navy-900); box-shadow: 0 18px 34px -14px rgba(10,22,51,.7); animation: bob 7s ease-in-out infinite; }
+.invite__toast svg { width: 18px; height: 18px; color: var(--coral); }
+.invite h3 { font-size: 28px; line-height: 1.15; letter-spacing: -.03em; color: var(--navy-900); }
+.invite p { margin-top: 10px; max-width: 360px; font-size: 16px; color: var(--muted); }
+.invite .facts { justify-content: center; margin-top: 22px; }
+.invite .btn { margin-top: 28px; }
 
 /* --- Página /agendar --- */
 .booking {
@@ -444,14 +463,26 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   padding: 140px 0 100px; color: var(--white);
   background: radial-gradient(110% 80% at 0% 100%, var(--navy-800) 0%, var(--navy-900) 50%, var(--navy-950) 100%);
 }
+.booking__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.booking__bg .hero__grid { inset: 0 0 auto; height: 800px; }
 .booking__head { max-width: 640px; margin: 0 auto 44px; text-align: center; }
 .booking__title { margin-top: 22px; font-size: clamp(38px, 5vw, 62px); line-height: 1.02; font-weight: 700; letter-spacing: -.045em; }
 .booking__title em { color: var(--coral); font-size: 1.1em; }
 .booking__lead { margin-top: 18px; font-size: 18px; color: rgba(234,244,255,.72); }
 .booking__embed { min-height: 720px; }
-.booking__embed iframe { display: block; width: 100%; height: 820px; border: 0; }
+.booking__embed.is-loading::before { content: ""; position: absolute; left: 50%; top: 240px; width: 36px; height: 36px; margin-left: -18px; border-radius: 50%; border: 3px solid var(--sky-100); border-top-color: var(--coral); animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.booking__embed iframe { position: relative; display: block; width: 100%; height: 820px; border: 0; }
 .booking__alt { margin-top: 20px; text-align: center; font-size: 14px; color: rgba(234,244,255,.72); }
 .booking__alt a { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.next { margin-top: 88px; }
+.next__title { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; font-weight: 700; letter-spacing: -.04em; text-align: center; }
+.next__title em { color: var(--coral); font-size: 1.1em; }
+.next__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; }
+.next__list li { display: flex; gap: 16px; }
+.next__list li > span { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; font-family: var(--serif); font-size: 22px; color: var(--sky-200); background: rgba(156,203,255,.1); box-shadow: inset 0 0 0 1px rgba(156,203,255,.25); }
+.next__list b { font-size: 18px; letter-spacing: -.015em; }
+.next__list p { margin-top: 4px; font-size: 15.5px; color: rgba(234,244,255,.72); }
 
 /* ==========================================================
    FOOTER
@@ -489,6 +520,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .section__head--row { flex-direction: column; align-items: flex-start; }
   .steps { grid-template-columns: 1fr; gap: 0; }
   .works { grid-template-columns: 1fr; }
+  .next__list { grid-template-columns: 1fr; gap: 24px; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
@@ -512,6 +544,12 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .agenda { padding: 90px 0; border-radius: 28px 28px 0 0; }
   .cal-card__head { flex-direction: column; align-items: flex-start; }
   .booking { padding-top: 120px; }
+  .invite { padding: 28px 20px 32px; }
+  .facts { gap: 6px; }
+  .facts li { gap: 5px; padding: 6px 10px 6px 7px; font-size: 12.5px; letter-spacing: -.01em; }
+  .facts svg { width: 15px; height: 15px; }
+  .invite__toast { right: -4px; }
+  .invite .btn { width: 100%; padding: 0 18px; }
   .booking__embed iframe { height: 1420px; }
   .marquee span { font-size: 24px; }
 }
