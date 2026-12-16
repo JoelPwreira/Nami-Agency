@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar una reunión — Nami Agency</title>
+  <meta name="description" content="Elige día y hora para una videollamada de 30 minutos con Nami Agency." />
+  <meta name="theme-color" content="#0A1633" />
+  <meta property="og:title" content="Agendar una reunión — Nami Agency" />
+  <meta property="og:description" content="Elige día y hora para una videollamada de 30 minutos." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="/" class="logo" aria-label="Nami Agency, inicio">
+        <img class="logo__img" src="/logo-nami.svg" alt="" width="982" height="376" />
+      </a>
+      <a href="/" class="btn btn--ghost btn--sm">Volver a la web</a>
+    </div>
+  </header>
+
+  <main class="booking">
+    <div class="container">
+      <div class="booking__head">
+        <span class="pill"><span class="pill__dot"></span>Videollamada · 30 min</span>
+        <h1 class="booking__title">Elige cuándo <em>hablamos.</em></h1>
+        <p class="booking__lead">Selecciona un hueco libre y deja tus datos para reservar la llamada.</p>
+      </div>
+      <div class="cal-card">
+        <div class="cal-card__embed booking__embed" id="booking">
+          <div class="cal-fallback">
+            <b>Calendario no disponible</b>
+            <p>Ahora mismo no podemos mostrar los horarios. Vuelve a intentarlo más tarde.</p>
+          </div>
+        </div>
+      </div>
+      <p class="booking__alt" id="booking-alt" hidden>¿No ves el calendario? <a id="booking-link" target="_blank" rel="noopener">Ábrelo en Google Calendar</a></p>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="/" class="logo logo--light" aria-label="Nami Agency, ir al inicio">
+        <img class="logo__img" src="/logo-nami.svg" alt="" width="982" height="376" />
+      </a>
+      <p class="footer__copy">© <span id="year">2026</span> Nami Agency</p>
+    </div>
+  </footer>
+
+  <script src="/main.js"></script>
+  <script src="/agendar/agendar.js"></script>
+</body>
+</html>

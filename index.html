@@ -28,7 +28,7 @@
         <a href="#metodo">Método</a>
         <a href="#agenda">Contacto</a>
       </nav>
-      <a href="#agenda" class="btn btn--coral btn--sm">Agendar reunión</a>
+      <a href="/agendar" class="btn btn--coral btn--sm">Agendar reunión</a>
     </div>
   </header>
 
@@ -55,7 +55,7 @@
             damos vida a tus redes. Todo lo que tu negocio necesita para crecer en digital, en un solo equipo.
           </p>
           <div class="hero__ctas reveal" style="--d:.24s">
-            <a href="#agenda" class="btn btn--coral btn--lg">
+            <a href="/agendar" class="btn btn--coral btn--lg">
               Agendar una reunión
               <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
@@ -275,12 +275,15 @@
                   <span>Videollamada · 30 min</span>
                 </div>
               </div>
-              <a class="cal-card__open" id="cal-open" href="#" target="_blank" rel="noopener">Abrir en otra pestaña ↗</a>
             </div>
-            <div id="cal-inline" class="cal-card__embed">
-              <div class="cal-loading">
-                <div class="cal-loading__spinner"></div>
-                <span>Cargando calendario…</span>
+            <div class="cal-card__embed">
+              <div class="cal-fallback">
+                <div class="cal-fallback__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <b>Reserva tu llamada</b>
+                <p>Elige el día y la hora que mejor te vengan en nuestro calendario.</p>
+                <a class="btn btn--coral" href="/agendar">Ver horarios disponibles</a>
               </div>
             </div>
           </div>
