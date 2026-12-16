@@ -353,6 +353,21 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   background: var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m7 12.5 3.2 3L17 9' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;
 }
 
+/* --- Trabajos --- */
+.works { display: grid; grid-template-columns: repeat(2, 1fr); gap: 56px 32px; }
+.work__shots { position: relative; display: block; padding: 0 0 36px; }
+.work__desktop { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(10,22,51,.45), 0 0 0 1px var(--line); transition: transform .6s var(--ease); }
+.work__mobile { position: absolute; right: 22px; bottom: 0; width: 23%; height: auto; border-radius: 16px; border: 4px solid var(--navy-900); box-shadow: 0 24px 40px -16px rgba(10,22,51,.6); transition: transform .6s var(--ease); }
+.work__shots:hover .work__desktop { transform: translateY(-4px); }
+.work__shots:hover .work__mobile { transform: translateY(-10px); }
+.work__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.work__tag { padding: 5px 12px; border-radius: 99px; font-size: 12px; color: var(--white); background: var(--navy-900); }
+.work__tag--demo { color: var(--navy-800); background: var(--sky-100); }
+.work h3 { margin-top: 12px; font-size: 26px; line-height: 1.15; letter-spacing: -.03em; color: var(--navy-900); }
+.work p { margin-top: 10px; max-width: 500px; color: var(--muted); font-size: 16px; }
+.work__link { display: inline-block; margin-top: 16px; font-weight: 600; font-size: 15px; color: var(--navy-900); text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.work__link:hover { color: var(--coral); }
+
 /* --- Pasos --- */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: step; }
 .step { position: relative; padding: 34px 28px 30px; border-top: 1px solid var(--line); }
@@ -473,6 +488,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .card__split { grid-template-columns: 1fr; }
   .section__head--row { flex-direction: column; align-items: flex-start; }
   .steps { grid-template-columns: 1fr; gap: 0; }
+  .works { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
