@@ -17,6 +17,7 @@ python3 -m http.server 8000
 - `styles.css` — diseño (colores al principio, en `:root`)
 - `main.js` — animaciones
 - `agendar/` — página para reservar una reunión
+- `trabajos/` — capturas de los proyectos que se enseñan en la landing
 - `logo-nami.svg` — logo para fondos oscuros
 - `favicon.svg` — símbolo (n + ola) para la pestaña y el calendario
 
