@@ -435,8 +435,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .footer { background: var(--navy-950); color: rgba(234,244,255,.55); padding: 36px 0; font-size: 14px; }
 .footer__inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .footer .logo__img { height: 68px; }
-.footer__note em { font-size: 17px; color: var(--white); }
-.footer__note span { color: var(--coral); }
+.footer__contact { display: flex; align-items: baseline; gap: 12px; margin: 0; }
+.footer__label { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; }
+.footer__contact a { color: var(--white); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .3s var(--ease); }
+.footer__contact a:hover,
+.footer__contact a:focus-visible { border-bottom-color: var(--coral); }
 
 /* ==========================================================
    ANIMACIÓN DE ENTRADA
