@@ -1,6 +1,6 @@
 # Nami Agency
 
-Landing de Nami, agencia de marketing B2B. HTML, CSS y JS sin dependencias.
+Landing de Nami Agency: webs, reservas online, cartas digitales con QR, redes sociales y mantenimiento para restaurantes y pequeños negocios. HTML, CSS y JS sin dependencias.
 
 ## Primeros pasos
 
