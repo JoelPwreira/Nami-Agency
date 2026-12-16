@@ -10,9 +10,6 @@
   <meta property="og:description" content="Elige día y hora para una videollamada de 30 minutos." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
@@ -54,13 +51,16 @@
           </ul>
         </div>
         <div class="cal-card__embed booking__embed" id="booking">
-          <div class="cal-fallback">
-            <b>Calendario no disponible</b>
-            <p>Ahora mismo no podemos mostrar los horarios. Vuelve a intentarlo más tarde.</p>
+          <div class="cal-fallback" id="booking-ask">
+            <b>Ver los horarios disponibles</b>
+            <p>El calendario es de Google. Al mostrarlo, Google recibe datos de tu conexión y guarda una cookie de seguridad en tu navegador. <a href="/cookies">Más información</a></p>
+            <button class="btn btn--coral" id="booking-show" type="button">Aceptar y ver horarios</button>
+            <noscript><p>Necesitas activar JavaScript para ver el calendario aquí.</p></noscript>
           </div>
         </div>
       </div>
-      <p class="booking__alt" id="booking-alt" hidden>¿No ves el calendario? <a id="booking-link" target="_blank" rel="noopener">Ábrelo en Google Calendar</a></p>
+      <p class="booking__alt" id="booking-alt" hidden>¿Prefieres hacerlo fuera de esta web? <a id="booking-link" target="_blank" rel="noopener">Abre el calendario en Google</a></p>
+      <p class="booking__legal">Usaremos los datos de tu reserva solo para gestionar la llamada y responderte. Puedes acceder a ellos, corregirlos o pedir que los borremos. Más detalles en la <a href="/privacidad">política de privacidad</a>.</p>
 
       <section class="next" aria-labelledby="next-title">
         <h2 class="next__title" id="next-title">Así de <em>fácil</em></h2>
@@ -79,7 +79,13 @@
       <a href="/" class="logo logo--light" aria-label="Nami Agency, ir al inicio">
         <img class="logo__img" src="/logo-nami.svg" alt="" width="982" height="376" />
       </a>
+      <p class="footer__contact"><span class="footer__label">Contacto</span> <a href="mailto:nami.agncy@gmail.com">nami.agncy@gmail.com</a></p>
       <p class="footer__copy">© <span id="year">2026</span> Nami Agency</p>
+      <nav class="footer__legal" aria-label="Información legal">
+        <a href="/aviso-legal">Aviso legal</a>
+        <a href="/privacidad">Política de privacidad</a>
+        <a href="/cookies">Política de cookies</a>
+      </nav>
     </div>
   </footer>
 

@@ -18,6 +18,8 @@ python3 -m http.server 8000
 - `main.js` — animaciones
 - `agendar/` — página para reservar una reunión
 - `trabajos/` — capturas de los proyectos que se enseñan en la landing
+- `aviso-legal/`, `privacidad/`, `cookies/` — páginas legales
+- `fonts/` — fuentes alojadas en la propia web (licencia SIL OFL)
 - `logo-nami.svg` — logo para fondos oscuros
 - `favicon.svg` — símbolo (n + ola) para la pestaña y el calendario
 
