@@ -15,17 +15,18 @@ python3 -m http.server 8000
 
 - `index.html` — contenido
 - `styles.css` — diseño (colores al principio, en `:root`)
-- `main.js` — animaciones y calendario
+- `main.js` — animaciones
+- `agendar/` — página para reservar una reunión
 - `logo-nami.svg` — logo para fondos oscuros
 - `favicon.svg` — símbolo (n + ola) para la pestaña y el calendario
 
 ## Calendario de reuniones
 
-El botón «Agendar una reunión» lleva al calendario de Cal.com incrustado al final de la página.
-Para conectarlo a tu cuenta, cambia esta línea al principio de `main.js`:
+Los botones de agendar llevan a `/agendar`, que muestra la página de citas de Google Calendar.
+El enlace se configura en `agendar/agendar.js`:
 
 ```js
-const CAL_LINK = "nami-agency/30min";
+const BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/...";
 ```
 
-Si el enlace no existe, la página muestra un botón «Ver horarios disponibles» en vez del calendario.
+Los horarios, la duración y los huecos libres se gestionan desde Google Calendar.
