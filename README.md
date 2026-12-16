@@ -16,6 +16,8 @@ python3 -m http.server 8000
 - `index.html` — contenido
 - `styles.css` — diseño (colores al principio, en `:root`)
 - `main.js` — animaciones y calendario
+- `logo-nami.svg` — logo para fondos oscuros
+- `favicon.svg` — símbolo (n + ola) para la pestaña y el calendario
 
 ## Calendario de reuniones
 
