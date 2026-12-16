@@ -1,0 +1,25 @@
+# Nami — landing
+
+Landing de Nami, agencia de marketing B2B. HTML, CSS y JS sin dependencias.
+
+- `index.html` — contenido
+- `styles.css` — diseño (colores al principio, en `:root`)
+- `main.js` — animaciones y calendario
+
+## Calendario de reuniones
+
+El botón «Agendar una reunión» lleva al calendario de Cal.com incrustado al final de la página.
+Para conectarlo a tu cuenta, cambia esta línea al principio de `main.js`:
+
+```js
+const CAL_LINK = "nami-agency/30min";
+```
+
+Si el enlace no existe, la página muestra un botón «Ver horarios disponibles» en vez del calendario.
+
+## Verla en local
+
+```bash
+python3 -m http.server 8000
+# abre http://localhost:8000
+```
