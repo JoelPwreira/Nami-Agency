@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar una reunión — Nami Agency</title>
+  <meta name="description" content="Elige día y hora para una videollamada de 30 minutos con Nami Agency." />
+  <meta name="theme-color" content="#0A1633" />
+  <meta property="og:title" content="Agendar una reunión — Nami Agency" />
+  <meta property="og:description" content="Elige día y hora para una videollamada de 30 minutos." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="/" class="logo" aria-label="Nami Agency, inicio">
+        <img class="logo__img" src="/logo-nami.svg" alt="" width="982" height="376" />
+      </a>
+      <a href="/" class="btn btn--ghost btn--sm">Volver a la web</a>
+    </div>
+  </header>
+
+  <main class="booking">
+    <div class="booking__bg" aria-hidden="true">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--4"></div>
+      <div class="hero__grid"></div>
+      <div class="grain"></div>
+    </div>
+    <div class="container">
+      <div class="booking__head">
+        <span class="pill"><span class="pill__dot"></span>Gratis y sin compromiso</span>
+        <h1 class="booking__title">Elige cuándo <em>hablamos.</em></h1>
+        <p class="booking__lead">Cuéntanos cómo es tu negocio y vemos juntos qué le vendría bien.</p>
+      </div>
+      <div class="cal-card">
+        <div class="cal-card__head">
+          <div class="cal-card__who">
+            <span class="cal-card__avatar"><img src="/favicon.svg" alt="" width="42" height="42" /></span>
+            <div>
+              <b>Llamada con Nami Agency</b>
+              <span>Elige un hueco libre y deja tus datos</span>
+            </div>
+          </div>
+          <ul class="facts">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5V12l3 2M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>30 minutos</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2ZM15 11l6-3.5v9L15 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Google Meet</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Gratis</li>
+          </ul>
+        </div>
+        <div class="cal-card__embed booking__embed" id="booking">
+          <div class="cal-fallback" id="booking-ask">
+            <b>Ver los horarios disponibles</b>
+            <p>El calendario es de Google. Al mostrarlo, Google recibe datos de tu conexión y guarda una cookie de seguridad en tu navegador. <a href="/cookies">Más información</a></p>
+            <button class="btn btn--coral" id="booking-show" type="button">Aceptar y ver horarios</button>
+            <noscript><p>Necesitas activar JavaScript para ver el calendario aquí.</p></noscript>
+          </div>
+        </div>
+      </div>
+      <p class="booking__alt" id="booking-alt" hidden>¿Prefieres hacerlo fuera de esta web? <a id="booking-link" target="_blank" rel="noopener">Abre el calendario en Google</a></p>
+      <p class="booking__legal">Usaremos los datos de tu reserva solo para gestionar la llamada y responderte. Puedes acceder a ellos, corregirlos o pedir que los borremos. Más detalles en la <a href="/privacidad">política de privacidad</a>.</p>
+
+      <section class="next" aria-labelledby="next-title">
+        <h2 class="next__title" id="next-title">Así de <em>fácil</em></h2>
+        <ol class="next__list">
+          <li><span>1</span><div><b>Reservas tu hora</b><p>Elige el día y la hora y completa el formulario.</p></div></li>
+          <li><span>2</span><div><b>Recibes el enlace</b><p>La videollamada es por Google Meet, desde el móvil o el ordenador.</p></div></li>
+          <li><span>3</span><div><b>Hablamos de tu negocio</b><p>Te damos ideas concretas y, si encajamos, una propuesta a medida.</p></div></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="/" class="logo logo--light" aria-label="Nami Agency, ir al inicio">
+        <img class="logo__img" src="/logo-nami.svg" alt="" width="982" height="376" />
+      </a>
+      <p class="footer__contact"><span class="footer__label">Contacto</span> <a href="mailto:nami.agncy@gmail.com">nami.agncy@gmail.com</a></p>
+      <p class="footer__copy">© <span id="year">2026</span> Nami Agency</p>
+      <nav class="footer__legal" aria-label="Información legal">
+        <a href="/aviso-legal">Aviso legal</a>
+        <a href="/privacidad">Política de privacidad</a>
+        <a href="/cookies">Política de cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/main.js"></script>
+  <script src="/agendar/agendar.js"></script>
+</body>
+</html>
