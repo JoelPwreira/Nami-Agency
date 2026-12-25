@@ -54,12 +54,12 @@ Adicionales posibles: landing pages, formularios, catálogos digitales, enlaces 
 
 ## Proyectos de muestra
 
-Muestran lo que sabemos hacer. No atribuirles resultados ni llamar cliente a quien no lo sea. La landing etiqueta Brown Bear como «Cliente»: pendiente de que el equipo lo confirme.
+Muestran lo que sabemos hacer. No atribuirles resultados ni llamar cliente a quien no lo sea. Brown Bear es cliente real (confirmado por el equipo).
 
 | Proyecto | Qué es | Enlace |
 |---|---|---|
 | Baden Boys | Web de demostración para una hamburguesería smash ficticia | https://baden-boys.vercel.app/ |
-| Brown Bear Bakery | Proyecto para una panadería y cafetería | https://brown-bear-carta.vercel.app/ |
+| Brown Bear Bakery | Cliente. Carta digital para una panadería y cafetería | https://brown-bear-carta.vercel.app/ |
 | Viajes Olympia Madrid | Propuesta de renovación web para una agencia de viajes | https://viajes-olympia-madrid.vercel.app/ |
 
 ## Cómo debe trabajar Claude
