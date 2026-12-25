@@ -1,6 +1,6 @@
-# Nami Agency
+# NAMI Agency
 
-Landing de Nami Agency: webs, reservas online, cartas digitales con QR, redes sociales y mantenimiento para restaurantes y pequeños negocios. HTML, CSS y JS sin dependencias.
+Landing de NAMI Agency: webs, reservas online, cartas digitales con QR, mantenimiento y redes sociales para restaurantes y pequeños negocios. HTML, CSS y JS sin dependencias.
 
 ## Primeros pasos
 

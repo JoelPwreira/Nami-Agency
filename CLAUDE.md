@@ -54,11 +54,11 @@ Adicionales posibles: landing pages, formularios, catálogos digitales, enlaces 
 
 ## Proyectos de muestra
 
-Son demostraciones de lo que sabemos hacer. No presentarlos como clientes reales ni atribuirles resultados.
+Muestran lo que sabemos hacer. No atribuirles resultados ni llamar cliente a quien no lo sea. La landing etiqueta Brown Bear como «Cliente»: pendiente de que el equipo lo confirme.
 
 | Proyecto | Qué es | Enlace |
 |---|---|---|
-| Baden Boys | Web para una hamburguesería smash | https://baden-boys.vercel.app/ |
+| Baden Boys | Web de demostración para una hamburguesería smash ficticia | https://baden-boys.vercel.app/ |
 | Brown Bear Bakery | Proyecto para una panadería y cafetería | https://brown-bear-carta.vercel.app/ |
 | Viajes Olympia Madrid | Propuesta de renovación web para una agencia de viajes | https://viajes-olympia-madrid.vercel.app/ |
 
@@ -89,11 +89,14 @@ Es contexto, no una orden: abordar cada punto cuando alguien del equipo lo pida.
 4. Reescribir el portfolio PDF con textos definitivos, página por página. Mantener el estilo minimalista; dar protagonismo a web, reservas, QR y mantenimiento; dejar las redes como complemento; quitar la renovación de identidad visual y el «diseño gráfico adaptado a tu marca»; simplificar las condiciones comerciales.
 5. Convertir la lista de restaurantes en oportunidades: verificar, priorizar, preparar mensajes y propuestas personalizadas, y hacer seguimiento.
 6. Repartir funciones (comercial, desarrollo web, redes, clientes, revisión, administración) y listar las decisiones legales pendientes.
-7. Alinear la landing de este repo con este documento. Hoy se presenta como agencia de marketing B2B centrada en landing pages y anuncios, y no menciona restaurantes, reservas, cartas QR ni mantenimiento.
+7. Completar titular, NIF y domicilio en `aviso-legal/` y `privacidad/`, que siguen como «Pendiente de completar». Consultarlo con la gestoría.
 
 ## Este repositorio
 
 Landing de NAMI Agency en HTML, CSS y JS, sin dependencias ni compilación. Archivos, arranque en local y configuración del calendario: ver `README.md`.
 
+- **Producción es la rama `main`**: Vercel publica lo que llega a ella. Partir siempre de `main`; `dev` puede estar anticuada.
+- Los botones de agendar llevan a `/agendar` (Google Calendar). El calendario solo se carga si el visitante lo acepta.
+- `CLAUDE.md` está en `.vercelignore` para que no se publique con la web.
 - Los colores y las tipografías se definen en `:root`, al principio de `styles.css`.
-- La web está en español.
+- La web está en español y su mensaje sigue este documento: si cambian los servicios o el posicionamiento, hay que actualizarla.

@@ -277,6 +277,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
    SECCIONES
    ========================================================== */
 .section { padding: 110px 0; }
+.section--problems { padding-bottom: 0; }
 .section--tight { padding: 40px 0 120px; }
 .section__head { margin-bottom: 56px; }
 .section__head--row { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
@@ -375,6 +376,8 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 
 /* --- Pasos --- */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: step; }
+.steps--4 { grid-template-columns: repeat(4, 1fr); }
+.steps--4 .step h3 { margin-top: 0; }
 .step { position: relative; padding: 34px 28px 30px; border-top: 1px solid var(--line); }
 .step::before {
   content: ""; position: absolute; left: 0; top: -1px; height: 2px; width: 0;
@@ -541,6 +544,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
    RESPONSIVE
    ========================================================== */
 @media (max-width: 1080px) {
+  .steps--4 { grid-template-columns: repeat(2, 1fr); }
   .hero__inner { grid-template-columns: 1fr; gap: 40px; }
   .hero__visual { height: 460px; max-width: 600px; width: 100%; margin-inline: auto; }
   .hero { padding-bottom: 180px; }
@@ -552,7 +556,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .card--wide, .card--full { grid-column: auto; }
   .card__split { grid-template-columns: 1fr; }
   .section__head--row { flex-direction: column; align-items: flex-start; }
-  .steps { grid-template-columns: 1fr; gap: 0; }
+  .steps, .steps--4 { grid-template-columns: 1fr; gap: 0; }
   .works { grid-template-columns: 1fr; }
   .next__list { grid-template-columns: 1fr; gap: 24px; }
 }
